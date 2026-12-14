@@ -2,6 +2,8 @@
 
 An album by dataplex, 2026. AI-assisted production; satire about technology, institutions and ourselves.
 
+**[Read the lyrics for every track: LYRICS.md](LYRICS.md)**
+
 Tracks are numbered so they sort and play in album order. Click a file, then use GitHub's download button, or clone the repo.
 
 | # | Title | File |
